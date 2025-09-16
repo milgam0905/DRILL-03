@@ -17,12 +17,10 @@ def move_right():
     pass
 
 
-
-
-
 def move_up():
+    x = 770
     for y in range(50, 550, 10):
-        clear_canvas()
+        man_draw(x, y)
 
     pass
 
