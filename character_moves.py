@@ -65,12 +65,21 @@ def move_triangle():
 
 def move_circle():
     print("MOVING CIRCLE")
+    r = 250
+    for c in range(270, 630, 10):
+        x = 400 + r * math.cos(math.radians(c))
+        y = 300 + r * math.sin(math.radians(c))
+        clear_canvas()
+        man.draw_now(x, y)
+        delay(0.1)
+
+
     pass
 
 
 while True:
     # move_rectangle()
-    move_triangle()
+    # move_triangle()
     move_circle()
     
 close_canvas()
