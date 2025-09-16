@@ -50,6 +50,7 @@ def move_rectangle():
 
 def move_triangle():
     print("MOVING TRIANGLE")
+    move_right()
     pass
 
 
@@ -59,7 +60,7 @@ def move_circle():
 
 
 while True:
-    move_rectangle()
+    # move_rectangle()
     move_triangle()
     move_circle()
     
