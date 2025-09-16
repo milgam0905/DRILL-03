@@ -1,5 +1,6 @@
 from pico2d import *
 
+
 open_canvas()
 man = load_image('character.png')
 

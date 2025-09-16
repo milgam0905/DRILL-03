@@ -1,6 +1,7 @@
 from pico2d import *
 import math
 
+
 # 캔버스 설정
 open_canvas(800, 600)
 
