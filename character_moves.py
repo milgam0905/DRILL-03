@@ -4,10 +4,12 @@ open_canvas()
 
 
 def move_ractangle():
+    print("Moving RACTANGLE")
     pass
 
 
 def move_circle():
+    print("Moving CIRCLE")
     pass
 
 
