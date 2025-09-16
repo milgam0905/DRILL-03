@@ -41,9 +41,9 @@ def move_down():
 
 def move_rectangle():
     print("MOVING RECTANGLE")
-    # move_right()
-    # move_up()
-    # move_left()
+    move_right()
+    move_up()
+    move_left()
     move_down()
     pass
 
