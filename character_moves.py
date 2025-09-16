@@ -3,17 +3,27 @@ from pico2d import *
 open_canvas()
 man = load_image('character.png')
 
+def man_draw(x: int, y: int):
+    clear_canvas()
+    man.draw_now(x, y)
+    delay(0.1)
+
 
 def move_right():
+    y = 50
     for x in range(30, 770, 10):
-        clear_canvas()
-        man.draw_now(x,50)
-        delay(0.1)
+        man_draw(x, y)
 
     pass
 
 
+
+
+
 def move_up():
+    for y in range(50, 550, 10):
+        clear_canvas()
+
     pass
 
 
