@@ -33,6 +33,9 @@ def move_left():
 
 
 def move_down():
+    x = 30
+    for y in range(550, 50, -10):
+        man_draw(x, y)
     pass
 
 
@@ -40,7 +43,7 @@ def move_rectangle():
     print("MOVING RECTANGLE")
     # move_right()
     # move_up()
-    move_left()
+    # move_left()
     move_down()
     pass
 
