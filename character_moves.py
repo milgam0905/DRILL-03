@@ -5,6 +5,11 @@ man = load_image('character.png')
 
 
 def move_right():
+    for x in range(30, 770, 10):
+        clear_canvas()
+        man.draw_now(x,50)
+        delay(0.1)
+
     pass
 
 
