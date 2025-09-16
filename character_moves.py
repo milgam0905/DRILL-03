@@ -50,7 +50,11 @@ def move_rectangle():
 
 def move_triangle():
     print("MOVING TRIANGLE")
-    move_right()
+    # move_right()
+    for x, y in zip(range(770, 400, -10), range(50, 550, 13)):
+        clear_canvas()
+        man.draw_now(x,y)
+        delay(0.1)
     pass
 
 
