@@ -40,7 +40,7 @@ def move_down():
 
 
 def move_rectangle():
-    print("MOVING RECTANGLE")
+    # print("MOVING RECTANGLE")
     move_right()
     move_up()
     move_left()
@@ -49,7 +49,7 @@ def move_rectangle():
 
 
 def move_triangle():
-    print("MOVING TRIANGLE")
+    # print("MOVING TRIANGLE")
     move_right()
     for x, y in zip(range(770, 400, -10), range(50, 550, 13)):
         clear_canvas()
@@ -64,7 +64,7 @@ def move_triangle():
 
 
 def move_circle():
-    print("MOVING CIRCLE")
+    # print("MOVING CIRCLE")
     r = 250
     for c in range(270, 630, 10):
         x = 400 + r * math.cos(math.radians(c))
@@ -78,8 +78,8 @@ def move_circle():
 
 
 while True:
-    # move_rectangle()
-    # move_triangle()
+    move_rectangle()
+    move_triangle()
     move_circle()
     
 close_canvas()
