@@ -2,6 +2,7 @@ from pico2d import *
 
 open_canvas()
 
+boy = load_image('character.png')
 
 def move_ractangle():
     print("Moving RACTANGLE")
@@ -9,13 +10,17 @@ def move_ractangle():
 
 
 def move_circle():
-    print("Moving CIRCLE")
+    clear_canvas_now()
+    boy.draw_now(400,300)
+    delay(0.1)
+
     pass
 
 
 while True:
-    move_ractangle()
     move_circle()
+    move_ractangle()
+    #break
     pass
 
 close_canvas()
